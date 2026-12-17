@@ -40,7 +40,7 @@ Model. A dimensional model with two fact tables sharing four dimensions, all bui
 | dim_aircraft | one row per aircraft type |
 | dim_class | one row per travel class |
 
-![Star schema](schema.png)
+![Star schema](Schema.png)
 
 Two fact tables are used instead of one because tickets have no flight key. Joining tickets to flights on customer alone matches one ticket line to several flights and counts the same revenue more than once. Keeping the facts separate avoids that. Revenue is therefore reported at ticket level and not per route.
 
