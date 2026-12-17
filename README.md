@@ -68,7 +68,7 @@ Source revenue minus modelled revenue is 0, and source row count minus modelled 
 
 The notebook runs in Google Colab or locally with Python and pandas, and needs no database server.
 
-Open Air_Cargo_Analysis.ipynb and upload the four CSV files from the data folder to the notebook session. Run the cells in order. The first cell creates the SQLite database and loads the files, and it can be re-run at any time to start from a clean database.
+Open Air_Cargo_Analysis.ipynb and upload the four CSV files to the notebook session. Run the cells in order. The first cell creates the SQLite database and loads the files, and it can be re-run at any time to start from a clean database.
 
 The validation cells at the end should return 0 for every check.
 
